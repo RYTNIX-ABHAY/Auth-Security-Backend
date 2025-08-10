@@ -9,9 +9,11 @@ This project is a secure MERN stack setup with:
 
 >Data Validation using validator.js
 
-
+------------------------------------------------------------------------------------------------------------
 
 🚀 Features
+
+
 1.User Registration & Login
 
 Passwords are hashed before saving in the database
@@ -33,7 +35,7 @@ Restricts certain endpoints to specific roles (e.g., only Admin can register ano
 Email, password, and mobile number validation
 
 
-
+--------------------------------------------------------------------------------------------------
 🛠️ Tech Stack
 Frontend: React.js (optional for testing APIs)
 
@@ -44,7 +46,7 @@ Database: MongoDB + Mongoose
 Auth: JWT + bcrypt
 
 Validation: validator.js
-
+---------------------------------------------------------------------------------------------------
 
 🔑 API Flow
 Register User → Validates inputs → Hashes password → Saves to DB
